@@ -1,5 +1,3 @@
-# Feature descriptions
-
 ## Table of contents
 
 - [Introduction](#introduction)
