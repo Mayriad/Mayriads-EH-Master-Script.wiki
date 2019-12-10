@@ -50,6 +50,8 @@ When you use this feature to download an archive without doing the steps above f
 
 Alternatively, to manually grant this permission, you can open this script in your userscript engine, go to the settings tab for this script, then add "*" (without quotes) to the "user domain whitelist" under "XHR security".
 
+You might need to give this permission every time this script is updated. If this is the case, the first method would be more convenient.
+
 ### Option to use GM.download() for torrents
 
 This option in the control panel
