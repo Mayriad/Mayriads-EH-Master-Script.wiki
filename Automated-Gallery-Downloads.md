@@ -12,7 +12,7 @@
 
 ## Introduction
 
-The download shortcuts feature automates gallery downloads using the three official gallery download methods, which include the doggie bag archiver, H@H downloader, and EHTracker torrents. It also includes a page download button that will automatically start downloads to download all galleries on one page or all pages after it is clicked.
+The automated gallery downloads feature automates gallery downloads using the three official gallery download methods, which include the doggie bag archiver, H@H downloader, and EHTracker torrents. It also includes a page download button that will automatically start downloads to download all galleries on one page or all pages after it is clicked.
 
 This is not an image crawler, so you need to be logged in and GP or credits will be required to download galleries, unless you only download torrents. Furthermore, the site only allows you to use the H@H downloader if you are running a H@H client. The upside is that this may well be the easiest and fastest option for mass downloads, and it is unlikely that you will get banned for using this script, unless your setting for the page download mode is [too aggressive](#page-download).
 
