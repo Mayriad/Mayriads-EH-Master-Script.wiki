@@ -88,13 +88,13 @@ Applies colour coding to new and expunged galleries on all types of gallery list
 
 This feature will colour the titles and timestamps of new galleries blue and those of expunged galleries red to make them easier to spot.
 
-### Gallery download shortcuts
+### Automated gallery downloads
 
-Adds download shortcut buttons to automatically download galleries directly from all types of gallery lists.
+Adds buttons to automatically download galleries or whole gallery lists directly from all types of gallery lists.
 
 It uses the three official gallery download methods, which include the doggie bag archiver, H@H downloader, and EHTracker torrents. It also includes a page download button that will automatically start downloads to download all galleries on one page or all pages after it is clicked. This is not an image ripper so GP or credits will be required to download galleries unless you only download torrents.
 
-This is the most complicated feature in this script, and there are some additional steps you may need to take, and notes that you should read. These are explained in [a dedicated wiki page]().
+This is the most complicated feature in this script, and there are some additional steps you may need to take, and notes that you should read. These are explained in [the dedicated wiki page for this feature](https://github.com/Mayriad/Mayriads-EH-Master-Script/wiki/Automated-gallery-downloads).
 
 ### Open galleries in tabs
 
