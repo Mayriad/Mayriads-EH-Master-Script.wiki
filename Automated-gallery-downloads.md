@@ -32,7 +32,7 @@ If you want to use this feature, you basically have to use Tampermonkey, because
 
 On the other hand, if you are not planning to download doggie bag archives or safely download torrents using this feature, this feature can still download archives using the H@H options if you qualify for the H@H downloader, and torrents using the less reliable iframe method. In this case, you need to adjust the first option below accordingly and untick the second option. You can also use userscript engines other than Tampermonkey, although I cannot recommend this route since I have not deeply tested this script on other engines.
 
-If you enable at least one of the options below, you firstly need to head to the "downloads beta" section in Tampermonkey advanced settings, change download mode to "browser API" and agree to let Tampermonkey handle your downloads. The advanced settings are only available if you enable the advanced config mode in your Tampermonkey settings, which should be the first option on top. This step is required to use `GM.download()` to safely handle your downloads.
+If you enable at least one of the options below on a Chromium browser, you firstly need to head to the "downloads beta" section in Tampermonkey advanced settings, change download mode to "browser API" and agree to let Tampermonkey handle your downloads. The advanced settings are only available if you enable the advanced config mode in your Tampermonkey settings, which should be the first option on top. This step is required to use `GM.download()` to safely handle your downloads. Some non-Chromium browsers may require this step as well.
 
 In any case, you need to allow your browser to download multiple files on EH. To ensure the best download experience, you should also configure your browser to automatically save files without promoting you to select a download location for each file.
 
@@ -50,8 +50,6 @@ When you use this feature to download an archive without doing the steps above f
 
 Alternatively, to manually grant this permission, you can open this script in your userscript engine, go to the settings tab for this script, then add "*" (without quotes) to the "user domain whitelist" under "XHR security".
 
-You might need to give this permission every time this script is updated. If this is the case, the first method would be more convenient.
-
 ### Option to use GM.download() for torrents
 
 This option in the control panel
@@ -60,7 +58,7 @@ This option in the control panel
 ☑ Use the more reliable GM.download() method to download torrents
 ```
 
-requires adding ".torrent" (without quotes) to the "whitelisted file extensions" under "downloads beta" in Tampermonkey advanced settings, because ".torrent" is not a common extension and is not whitelisted by default in Tampermonkey.
+requires adding ".torrent" (without quotes) to the "whitelisted file extensions" under "downloads beta" in the Tampermonkey advanced settings mentioned above, because ".torrent" is not a common extension and is not whitelisted by default in Tampermonkey.
 
 [⇧ Back to table of contents](#table-of-contents)
 
