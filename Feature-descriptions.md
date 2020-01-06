@@ -134,6 +134,8 @@ Fits images to screen instead of width in the basic image viewer and adds a butt
 
 Fits images to screen instead of width in the MPV and adds a button to temporarily toggle the fit.
 
+This feature has an experimental multi-page spread (MPS) mode in which multiple images will be displayed at once when they are narrow enough. Because the MPV is not designed to have multiple images per "row," the navigation would be broken for large galleries. Short galleries like doujinshi's should be okay.
+
 ### Hide MPV toolbar
 
 Hides the vertical toolbar in the MPV, which can rest on top of images, and only reveals it on hover.
