@@ -54,7 +54,7 @@ Adds buttons to the bottom right corner which will automatically scroll the page
 
 ### Dawn reward extension
 
-Extends the availability of the daily dawn reward event so that it can be collected from any page.
+Extends the availability of the daily dawn reward event so that it can be collected from any EH-related page.
 
 This makes the event available on the entire gallery system, the forums and HV. It is otherwise only available in EH gallery view and on the news page. The EH wiki is the only place that is not supported, but that is only because the script is not enabled on the EH wiki in general. To minimise intrusion, this feature does not give a notification when a daily dawn reward is collected.
 
