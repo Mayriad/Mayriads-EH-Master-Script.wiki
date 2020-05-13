@@ -163,6 +163,8 @@ This is the universal download method that is applicable to every gallery. You c
 
 When you are downloading a doggie bag archive, it is possible for the gallery download button to stay in the yellow "loading" state for several minutes, because the archive can take time to create and this depends on the site and not this script. This usually happens on old, large galleries. These galleries do not have archives ready for download because they are old, and recreating the archives take time because the galleries are large. It is not right if the button stays "loading" for ten minutes, though.
 
+If you enable the option to append identifiers to archives downloaded by this feature, you can easily add metadata to these archives in LANraragi using the dedicated LANraragi metadata plugin for this script. Please read [its feature description](https://github.com/Mayriad/Mayriads-EH-Master-Script/wiki/Feature-descriptions#lanraragi-metadata-plugin) to learn the details and requirements.
+
 ## H@H archive download
 
 You can select one of the six H@H archive types in the archive download option in the control panel to use the H@H downloader, provided that you qualify for it. In this case, this feature will not download anything in your browser, and it basically just completes the clicking process for you. Similar to the doggie bag archive method, H@H is also universally applicable and only the original version is always available. Therefore, this feature will download the original when the resample resolution you have chosen is not available.
