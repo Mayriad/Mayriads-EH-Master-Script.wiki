@@ -1,6 +1,6 @@
 General:
 
-- It seems userscripts can have load timing issues on Firefox and occasionally some features that load early may not be able to run e.g., scientific dark theme. I think this is a old problem that cannot be fixed.
+- It seems userscripts can have load timing issues on Firefox and occasionally some features that load early may not be able to run e.g., scientific dark theme. I think this is an old problem that cannot be fixed, so please enable the Firefox compatibility mode in the control panel to work around this issue.
 
 Automated gallery downloads:
 
