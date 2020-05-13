@@ -166,4 +166,14 @@ Adds links to gallery upload guides to the upload management bar.
 
 Adds a user-friendly control panel for this script to gallery lists, which also keeps the settings between updates.
 
+### LANraragi metadata plugin
+
+Allows [LANraragi](https://github.com/Difegue/LANraragi) to use a dedicated metadata plugin made for this userscript to directly and accurately retrieve EH metadata at any time.
+
+This plugin uses the gallery ID and token appended by the relevant option under [the automated gallery downloads feature](#automated-gallery-downloads), and generally only applies to archives downloaded using this feature with this required option enabled. Essentially it works with archives that have identifiers in the format of `[GID * GT *]` in their filenames. Note that this required option cannot work on some browsers, because they do not respect the filename specified in userscripts. It should at least work on Firefox, while Chromium browsers will not support it.
+
+This MEMS (acronym for Mayriad's EH Master Script) plugin generally only works with archives downloaded by this script, but is otherwise superior to the E-Hentai LANraragi metadata plugin because the latter relies on title and reverse image search methods, which are not always accurate and cannot find metadata for deleted galleries.
+
+The next release of LANraragi should come with this MEMS plugin; to use it before that, you need to download `MEMS.pm` from [the GitHub repository for this userscript](https://github.com/Mayriad/Mayriads-EH-Master-Script), and add it to LANraragi using the "upload plugin" button on the plugin configuration page in LANraragi.
+
 [⇧ Back to table of contents](#table-of-contents)
