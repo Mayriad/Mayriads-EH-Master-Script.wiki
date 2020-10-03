@@ -4,4 +4,4 @@ General:
 
 Automated gallery downloads:
 
-- After a gallery turns "unavailable" or "failed" while page download is running in a browser tab, the page download will not start new downloads when this tab does not have focus.
+- After a gallery turns "unavailable" or "failed" while page download is running in a browser tab, the page download may not start new downloads when this tab does not have focus.
