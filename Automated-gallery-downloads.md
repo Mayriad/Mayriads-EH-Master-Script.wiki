@@ -20,7 +20,7 @@ This feature was previously extracted from a very old version of this master scr
 
 Lastly, as I stated in the readme on the face of this repository:
 
-> 4) Although I have been using it for years, this script is way too big (25+ features and 4600+ lines of code) for me to test thoroughly all usage scenarios on all platforms, browsers, userscript engines and EH pages. This is made slightly worse by the fact that I have rewritten this script over the last 4 months and also added new features. Furthermore, there are errors that the script cannot handle, because I cannot trigger and test them in the first place. Therefore, there might be bugs and you should submit a report to me if you ever encounter one.
+> 4. Although I have been using it for years, this script is way too big (25+ features and 5000+ lines of code) for me to test thoroughly all usage scenarios on all platforms, browsers, userscript engines and EH pages for this public release. This is made slightly worse by the fact that I have rewritten this script over the last 4 months and also added new features. Furthermore, there are errors that the script cannot handle, because I cannot trigger and test them in the first place. Therefore, there might be bugs and you should submit a report to me if you ever encounter one.
 
 Although I have not had any problem downloading galleries with the current version of this feature, I do not know whether it will also work perfectly for you. For the time being, please be careful with this feature and check the actual files you downloaded for missed downloads and duplicates; simply counting the numbers should be good enough.
 
