@@ -86,7 +86,7 @@ Adjusts the height of each row in the thumbnail gallery list display mode to sho
 
 Applies colour coding to new and expunged galleries on all types of gallery lists, except for gallery toplists.
 
-This feature will colour the titles and timestamps of new galleries blue and those of expunged galleries red to make them easier to spot.
+This feature will colour the titles and timestamps of new galleries blue and those of expunged galleries red to make them easier to spot. The titles of new galleries will also be made bold for further enhancement and consistency with the timestamps.
 
 ### Automated gallery downloads
 
