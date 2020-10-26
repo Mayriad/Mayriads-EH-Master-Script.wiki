@@ -87,7 +87,7 @@ The first three states in the list above are sequential, while the last three ar
 
 1) Clicking a blue download button will change it to the yellow "loading" state and the script will start the download process in the background.
 
-2) Then, it will automatically move to the yellow "downloading" state if a file download has been successfully started in your browser using a secure method, which means this state will be skipped for torrent downloads if you have not enabled [the option to use the more reliable method](#option-to-use-GMdownload-for-torrents). This state will also be skipped for H@H downloads, because the H@H download options do not start file downloads in your browser.
+2) Then, it will automatically move to the yellow "downloading" state if a file download has been successfully started in your browser using a secure method, which means this state will be skipped for torrent downloads if you have not enabled the [option to use the more reliable method](#option-to-use-GMdownload-for-torrents). This state will also be skipped for H@H downloads, because the H@H download options do not start file downloads in your browser.
 
 3) While the button is in the yellow states, you can click this gallery download button to cancel the download. You can also cancel the file download in your browser's download manager during the "downloading" state. In both cases, the button will revert back to the initial blue state, where you can click the button to start the download again.
 
@@ -176,6 +176,8 @@ Unlike the doggie bag archives, H@H downloads do not stay free for a week after 
 [⇧ Back to table of contents](#table-of-contents)
 
 ## Issues
+
+Most users who have problems with this feature simply did not complete the setup according to the instructions, so please firstly confirm that you have completed the simple setup process.
 
 This script definitely cannot handle all errors that may occur when you use this feature, because there are some errors that I cannot trigger, which means I cannot add code to handle them. Therefore, please submit a report and discuss with me if this feature does not work for you. I think the most important error that cannot be handled right now is the error that would happen when you download doggie bag archives with this feature without enough GP or credits.
 
