@@ -94,7 +94,7 @@ Adds buttons to automatically download galleries or whole gallery lists directly
 
 It uses the three official gallery download methods, which include the doggie bag archiver, H@H downloader, and EHTracker torrents. It also includes a page download button that will automatically start downloads to download all galleries on one page or all pages after it is clicked. This is not an image ripper so GP or credits will be required to download galleries unless you only download torrents.
 
-This is the most complicated feature in this script, and there are some additional steps you may need to take, and notes that you should read. These are explained in [the dedicated wiki page for this feature](https://github.com/Mayriad/Mayriads-EH-Master-Script/wiki/Automated-gallery-downloads).
+This is the most complicated feature in this script, and there are some additional steps you may need to take, and notes that you should read. These are explained in the [dedicated wiki page for this feature](https://github.com/Mayriad/Mayriads-EH-Master-Script/wiki/Automated-gallery-downloads).
 
 ### Open galleries in tabs
 
@@ -170,10 +170,8 @@ Adds a user-friendly control panel for this script to gallery lists, which also 
 
 Allows [LANraragi](https://github.com/Difegue/LANraragi) to use a dedicated metadata plugin made for this userscript to directly and accurately retrieve EH metadata at any time.
 
-This plugin uses the gallery ID and token appended by the relevant option under [the automated gallery downloads feature](#automated-gallery-downloads), and generally only applies to archives downloaded using this feature with this required option enabled. Essentially it works with archives that have identifiers in the format of `[GID * GT *]` in their filenames. Note that this required option cannot work on some browsers, because they do not respect the filename specified in userscripts. It should at least work on Firefox, while Chromium browsers will not support it.
+This plugin uses the gallery ID and token appended by the relevant option under the [automated gallery downloads](#automated-gallery-downloads) feature, and generally only applies to archives downloaded using this feature with this required option enabled. Essentially it works with archives that have identifiers in the format of `[GID * GT *]` in their filenames. Note that this required option cannot work on some browsers, because they do not respect the filename specified in userscripts. It should at least work on Firefox, while some Chromium browsers will not support it.
 
-This MEMS (acronym for Mayriad's EH Master Script) plugin generally only works with archives downloaded by this script, but is otherwise superior to the E-Hentai LANraragi metadata plugin because the latter relies on title and reverse image search methods, which are not always accurate and cannot find metadata for deleted galleries.
-
-The next release of LANraragi should come with this MEMS plugin; to use it before that, you need to download `MEMS.pm` from [the GitHub repository for this userscript](https://github.com/Mayriad/Mayriads-EH-Master-Script), and add it to LANraragi using the "upload plugin" button on the plugin configuration page in LANraragi.
+This MEMS (acronym for Mayriad's EH Master Script) plugin generally only works with archives downloaded by this script, but is otherwise superior to the E-Hentai LANraragi metadata plugin because the latter relies on title and reverse image search methods, which are not always accurate and cannot find metadata for deleted galleries. LANraragi comes with this plugin, and a more technically standalone version is also available in this repository.
 
 [⇧ Back to table of contents](#table-of-contents)
