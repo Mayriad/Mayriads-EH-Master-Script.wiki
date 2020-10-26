@@ -163,7 +163,7 @@ This is the universal download method that is applicable to every gallery. You c
 
 When you are downloading a doggie bag archive, it is possible for the gallery download button to stay in the yellow "loading" state for several minutes, because the archive can take time to create and this depends on the site and not this script. This usually happens on old, large galleries. These galleries do not have archives ready for download because they are old, and recreating the archives take time because the galleries are large. It is not right if the button stays "loading" for ten minutes, though.
 
-If you enable the option to append identifiers to archives downloaded by this feature, you can easily add metadata to these archives in LANraragi using the dedicated LANraragi metadata plugin for this script. Please read [its feature description](https://github.com/Mayriad/Mayriads-EH-Master-Script/wiki/Feature-descriptions#lanraragi-metadata-plugin) to learn the details and requirements.
+If you enable the option to append identifiers to archives downloaded by this feature, you can easily add metadata to these archives in LANraragi using the dedicated LANraragi metadata plugin for this script. Please read [its feature description](https://github.com/Mayriad/Mayriads-EH-Master-Script/wiki/Feature-descriptions#lanraragi-metadata-plugin) to learn the details. Note that this option cannot work on some browsers, because they do not respect the filename specified in userscripts. It should at least work on Firefox, while some or most Chromium browsers will not support it; the only Chromium-based browser I know that seems to support this option is the Chromium-based Microsoft Edge.
 
 ## H@H archive download
 
